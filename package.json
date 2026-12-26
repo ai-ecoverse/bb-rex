@@ -1,0 +1,35 @@
+{
+  "name": "bb-plugin-rex",
+  "version": "0.1.0",
+  "description": "Opens a thread's folder as a session in Rex, on the machine the thread runs on.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "build": "bb plugin build ."
+  },
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Rex",
+    "description": "Opens a thread's folder as a session in Rex, on the machine the thread runs on.",
+    "branding": {
+      "icon": "./assets/icon.svg"
+    },
+    "server": "./server.ts",
+    "host": "./host.ts",
+    "skills": []
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
