@@ -1,7 +1,7 @@
 # Rex for bb
 
 Opens a bb thread's folder as a session in [Rex](https://www.superlogical.com/rex), on
-the machine the thread runs on. bb Vision uses it for "Terminal" in a thread's
+the machine the thread runs on. DoubbleVision uses it for "Terminal" in a thread's
 right sidebar.
 
 A thread keeps its session: opening it again leads to the same one, as long as
@@ -21,9 +21,11 @@ The link opens the session in Rex on any device that has the machine saved.
 ## Install
 
 ```sh
-npm install
-bb plugin install /path/to/bb-rex
+bb plugin install git:github.com/ai-ecoverse/bb-rex
 ```
+
+It needs bb 0.52 or newer. To work on it from a local folder, run `npm install`
+and `bb plugin install /path/to/bb-rex`.
 
 Rex has to be installed on the machine. The plugin looks for `rex` on the path,
 then for the one in Rex's server and in `/Applications/Rex.app`.
