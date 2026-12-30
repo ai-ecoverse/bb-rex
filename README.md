@@ -1,5 +1,7 @@
 # Rex for bb
 
+![A paper tyrannosaur tries to open a folder with its tiny arms](https://raw.githubusercontent.com/ai-ecoverse/bb-rex/main/docs/hero.webp)
+
 Opens a bb thread's folder as a session in [Rex](https://www.superlogical.com/rex), on
 the machine the thread runs on. DoubbleVision uses it for "Terminal" in a thread's
 right sidebar.
